@@ -1,4 +1,3 @@
-# Extended Colorscheme
 | Color       | HEX     | RGB                    | Xterm | Used for | Colorscheme |
 |:------------|:--------|:-----------------------|:------|:---------|:------------|
 | Dark-Blue   | #000b1e | rgba(0, 11, 30, 1)     | 017   | Darkest (app) background | Extra
