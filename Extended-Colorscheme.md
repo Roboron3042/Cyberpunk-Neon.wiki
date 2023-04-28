@@ -1,14 +1,14 @@
 | Color Name      | HEX     | RGB                    | Xterm | Used for                                            | Colorscheme |
 |:----------------|:--------|:-----------------------|:------|:----------------------------------------------------|:------------|
 | dark            | #000b1e | rgba(0, 11, 30, 1)     | 017   | Darkest background                                  | Extra
-| main-blue       | #091833 | rgba(9, 24, 51, 1)     |       | Text background                                     | Core
+| primary-blue    | #091833 | rgba(9, 24, 51, 1)     |       | Text background                                     | Core
 | secondary-blue  | #133e7c | rgba(19, 62, 124, 1)   | 025   | Button background                                   | Core
 | terciary-blue   | #0b2956 | rgba(11, 41, 86, 1)    |       | Button & Menu hover background                      | Derived
-| main-cyan       | #0abdc6 | rgba(10, 189, 198, 1)  | 044   | Foreground text. Non-text buttons                   | Core
+| primary-cyan    | #0abdc6 | rgba(10, 189, 198, 1)  | 044   | Foreground text. Non-text buttons                   | Core
 | secondary-cyan  | #057583 | rgba(5, 117, 131, 1)   |       | Secondary text                                      | Derived
-| main-pink       | #ea00d9 | rgba(234, 0, 217, 1)   | 201   | Accent (links, headers...). Non-text buttons hover) | Core
+| primary-pink    | #ea00d9 | rgba(234, 0, 217, 1)   | 201   | Accent (links, headers...). Non-text buttons hover) | Core
 | secondary-pink  | #8c038e | rgba(140, 3, 142, 1)   |       | Secondary text like dates                           | Derived
-| main-purple     | #711c91 | rgba(113, 28, 145, 1)  | 013   | Visited links, active button background             | Core
+| primary-purple  | #711c91 | rgba(113, 28, 145, 1)  | 013   | Visited links, active button background             | Core
 | secondary-purple| #321959 | rgba(50, 25, 89, 1)    |       | Selected items background. Hover button background  | Derived
 | red             | #ff0000 | rgba(255,0,0,1)        | 009   | Error text                                          | Extra
 | oragen          | #f57800 | rgba(245, 120, 0, 1)   | 208   | Strings, numbers                                    | Extra
